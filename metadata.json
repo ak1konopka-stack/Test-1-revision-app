@@ -1,0 +1,5 @@
+{
+  "name": "Academic Subject Line Assistant",
+  "description": "Generate professional and context-appropriate email subject lines for university students communicating with professors, TAs, and campus organizations.",
+  "requestFramePermissions": []
+}
